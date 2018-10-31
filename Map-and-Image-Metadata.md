@@ -15,6 +15,7 @@ Looks like I can use the class /util/PlotSetup. Stacking of sub-maps will be add
 1. What file contains the map/observation to be plotted?
 
 ### Observation List
+This is notional for a future iteration where I'm reading multiple map files for a single plot.
 1. Name of map file (PNG, bare - for navigation, parsable for target, date-time, and filter band or else these need to be in this metadata file)
 1. Valid latitude range
 1. Valid longitude range
