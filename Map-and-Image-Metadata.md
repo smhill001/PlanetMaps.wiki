@@ -36,5 +36,5 @@ This is description of what should be contained in a Python map object for my pu
 1. MapLay2 - layer 2 label, typically a filter, e.g., 650RED, 380NUV, 807NIR, etc. 
 
 This assumes that any image read will be tricolor, even grey-scale images. This is not a 'free' dimension for any number of layers, it's just an accommodation for standard image file formats. In theory you could use this feature to have a single band represented in each of the RGB layers for a different epoch to display changes as color features.
-1. Map projection ([Equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) a.k.a. Equidistant Cylindrical Projection  is only one initially allowed)
+1. Map projection ([Equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) a.k.a. Equidistant Cylindrical or Plate Carrée projection is the only one initially allowed as input)
 
