@@ -24,9 +24,10 @@ This is notional for a future iteration where I'm reading multiple map files for
 
 ### Map Object
 This is description of what should be contained in a Python map object for my purposes. I should be thinking about how to make this fully compatible with [CartoPy](https://scitools.org.uk/cartopy/docs/latest/#), Python's mapping library.
-1. Map name
-1. Map data dimensions
-1. Map coordinate dimensions
-1. Map spectral band(s)
-1. Map projection (Lambert equal area is only one initially allowed)
+1. Map target object (planet name or "Moon")
+1. Map name/ID (more detailed string name for particulars of map such as date, intent, spectral composition)
+1. Map data dimensions (pixel width and height)
+1. Map coordinate dimensions (longitude and latitude grid for pixels)
+1. Map layer labels. This assumes that any image read will be tricolor, even grey-scale images. This is not a 'free' dimension for any number of layers, it's just an accommodation for standard image file formats. In theory you could use this feature to have a single band represented in each of the RGB layers for a different epoch to display changes as color features.
+1. Map projection ([Equirectangular](https://en.wikipedia.org/wiki/Equirectangular_projection) a.k.a. Equidistant Cylindrical Projection  is only one initially allowed)
 
